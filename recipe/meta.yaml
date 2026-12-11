@@ -1,16 +1,16 @@
 {% set name = "eliot" %}
-{% set version = "1.17.5" %}
+{% set version = "1.18.1" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 6b3b17c60d8cbb9285369b61601bc5554aad023a153fc7bccadb1538968ea767
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: ea4a4733611ea9a0feb73ed905e8219bceddc8cc86c89dda2bb5eb944071c6b7
 
 build:
-  number: 1
+  number: 0
   skip: true  # [py<36]
   script: {{ PYTHON }} -m pip install . --no-deps -vv
 
