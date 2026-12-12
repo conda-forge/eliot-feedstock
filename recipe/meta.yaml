@@ -25,7 +25,7 @@ requirements:
     - boltons
     - pyrsistent
     - zope.interface
-    - aiocontextvars  # [py<37]
+    - orjson
 
 test:
   imports:
