@@ -1,5 +1,5 @@
 {% set name = "eliot" %}
-{% set version = "1.19.0" %}
+{% set version = "1.19.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,10 +7,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 339cc32a1ef95116d44292eb3d0fe8ffde52df11e7239772d6d087c48a41d316
+  sha256: 54e274cb05b497455053f054680e749d34bb8e6c640ec7e6d5ac8d6ee7ceea02
 
 build:
-  number: 1
+  number: 0
   skip: true  # [py<36]
   script: {{ PYTHON }} -m pip install . --no-deps -vv
 
